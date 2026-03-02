@@ -21,7 +21,8 @@
         <p>Hello! My name is <strong>Ahmed</strong>, and I am passionate about technology and learning new skills.<br>I
             enjoy exploring
             web
-            development, AI, and programming. My goal is to create useful projects that can help people in their daily
+            development, AI, and programming. <mark>My goal</mark> is to create useful projects that can help people in
+            their daily
             <em>life</em>
         </p>
     </section>
@@ -70,6 +71,17 @@
 
     </section>
     <section>
+        <article>
+            <dl>
+                <dt><h3>article exemple</h3> </dt>
+                <div>
+                    this is an example of an article inside a section. <br>
+                    this an aside note,like a tip or sidebar.
+                </div>
+            </dl>
+        </article>
+    </section>
+    <section>
         <h2>contact me</h2>
         <hr>
         <form>
@@ -97,7 +109,7 @@
             <br><br>
             <label for="message">Message:</label><br>
             <textarea id="message" name="message" rows="5" required></textarea><br><br>
-            <button type="submit">Submit</button>
+
         </form>
         <hr>
         <section>
@@ -105,12 +117,11 @@
             <form>
                 <p><strong>Number:</strong> <input type="number"></p>
                 <p><strong>Range:</strong> <input type="range"></p>
-                <p><strong>Date:</strong> <input type="text" placeholder="jj/mm/aaaa"></p>
-                <p><strong>Time:</strong> <input type="text" placeholder="--:--"> <input type="checkbox"> ○</p>
-                <p><strong>Date & Time:</strong> <input type="text" placeholder="jj/mm/aaaa --:--"> <input
-                        type="checkbox"> ○</p>
-                <p><strong>Month:</strong> <input type="text" placeholder="--- ---"> <input type="checkbox"> ○</p>
-                <p><strong>Week:</strong> <input type="text" placeholder="Semaine --, ---"> <input type="checkbox"> ○
+                <p><strong>Date:</strong> <input type="date"></p>
+                <p><strong>Time:</strong> <input type="time"> </p>
+                <p><strong>Date & Time:</strong> <input type="datetime-local"> </p>
+                <p><strong>Month:</strong> <input type="month"> </p>
+                <p><strong>Week:</strong> <input type="week">
                 </p>
                 <hr>
                 <p><strong>Gender:</strong>
@@ -122,10 +133,64 @@
                     <input type="checkbox"> CSS
                     <input type="checkbox"> JavaScript
                 </p>
-                <p><strong>Favorite Color:</strong> <input type="text" placeholder=""></p>
+                <p><strong>Favorite Color:</strong> <input type="color"></p>
             </form>
         </section>
         <hr>
+        <section>
+            <p>Choose a file to upload (Images, PDF, Word):</p>
+
+            <form>
+                <input type="file">
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+                <button type="button">Click Me</button>
+                <br><br>
+                <p>Image Button:</p>
+                <input type="image"
+                    src="https://pixelmechanics.com.sg/wp-content/uploads/2019/06/html5-logo-for-web-development.png">
+            </form>
+        </section>
+        <hr>
+        <section>
+            <h2>Media Examples</h2>
+
+            <!-- Audio -->
+            <audio controls>
+                <source
+                    src="https://audio-variant-previews.envatousercontent.com/M4A/a3/65/19/b3/09/v1_E10/E10IJ47I.m4a"
+                    type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <br><br>
+
+            <!-- Video -->
+            <video width="400" controls>
+                <source
+                    src="videos/كيف تبدأ في مجال اختبار البرمجيات في 2024 _ How to Start your Software Testing Career.mp4"
+                    type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <br><br>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/yU20m38Kwgw?si=CezvIJQhycwlR10N"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+
+        <br>
+        <section>
+            <h2>Skills</h2>
+
+            <select>
+                <option>HTML5</option>
+                <option>CSS3</option>
+                <option>JavaScript</option>
+            </select>
+        </section>
         <h2>Skills</h2>
         <ul>
             <li>HTML & CSS</li>
